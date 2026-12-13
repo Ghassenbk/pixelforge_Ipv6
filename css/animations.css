@@ -1,0 +1,14 @@
+@keyframes fade-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.reduce-motion .packet{display:none}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes stream{to{stroke-dashoffset:-64}}
+@keyframes sparkle{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes portal-open{from{transform:scale(.85);opacity:.3}to{transform:scale(1);opacity:1}}
+@keyframes correct-burst{0%{box-shadow:0 0 0 0 #5bffd04d}100%{box-shadow:0 0 0 18px #5bffd000}}
+@keyframes error-nudge{0%,100%{transform:translateX(0)}30%{transform:translateX(-3px)}70%{transform:translateX(3px)}}
+@keyframes confetti{0%{transform:translateY(-35px) rotate(0);opacity:0}15%{opacity:1}100%{transform:translateY(490px) rotate(170deg);opacity:0}}
+.main>section,.main>.page-header,.level-intro,.challenge{animation:fade-in .4s ease both}.portal-float{animation:float 5s ease-in-out infinite}.hero-orbit,.particles{animation:sparkle 5s ease-in-out infinite}.flow-line{stroke-dasharray:7 9;animation:stream 3s linear infinite}.portal-visual{transform-origin:center;animation:portal-open .6s ease both}.portal-visual .ring{animation:sparkle 3s ease-in-out infinite}.correct-burst{animation:correct-burst .65s ease-out}.error-nudge{animation:error-nudge .3s ease}.node-active>rect{filter:drop-shadow(0 0 5px #5bffd018)}.boss-face{animation:float 4s ease-in-out infinite}.result-symbol{animation:portal-open .7s ease}.confetti{position:absolute;width:6px;height:12px;background:var(--mint);left:var(--left);top:0;animation:confetti 4s ease-in infinite;animation-delay:var(--delay);pointer-events:none;opacity:0}.confetti:nth-child(3n){background:var(--blue)}.confetti:nth-child(3n + 1){background:var(--purple)}.paused *{animation-play-state:paused!important}.reduce-motion *,.reduce-motion *:before,.reduce-motion *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reduce-motion .confetti{display:none}
+@media(prefers-reduced-motion:reduce){body:not(.allow-motion) *{animation:none!important;transition:none!important}}
+
+@keyframes gate-open{from{transform:scaleX(.03);opacity:0}to{transform:scaleX(1);opacity:1}}
+.victory-portal{width:min(360px,100%);margin:0 auto}.victory-portal svg{display:block;width:100%}.victory-gate{transform-origin:180px 77px;animation:gate-open 1.2s ease-out}.brand img{animation:sparkle 5s ease-in-out infinite}.portal.correct .portal-visual{animation:portal-open .7s ease-out}
